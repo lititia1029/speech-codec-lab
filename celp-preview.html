@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CELP Listening Lab · ASAS</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:920px;margin:0 auto;padding:28px 5% 60px;font:16px/1.55 system-ui,sans-serif;color:#202b30;background:#fff}
+nav,.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+nav{gap:18px;font-size:14px}nav strong{margin-right:auto}
+a{color:#155959;text-underline-offset:4px}
+h1{font:normal clamp(34px,6vw,48px) Georgia,serif;margin:28px 0 8px}
+h2{font-size:21px;margin:0 0 12px}
+p{margin:8px 0 16px;color:#495861}
+section{border-top:1px solid #ccd4d4;padding-top:20px;margin-top:26px}
+select,button{border:1px solid #aebaba;border-radius:5px;padding:9px 12px;color:inherit;background:white;font:inherit;cursor:pointer;max-width:100%}
+button:hover{background:#edf4f3}
+button[aria-pressed=true]{background:#155959;color:white;border-color:#155959}
+button:disabled{opacity:.5}
+#choices{margin:16px 0 10px}
+audio{display:block;width:100%;height:40px;margin-top:8px}
+canvas{width:100%;height:114px;display:block;cursor:crosshair}
+#plot{position:relative;margin-top:14px;overflow:hidden}
+#marker{position:absolute;top:0;bottom:0;left:0;width:2px;background:#bd551c;pointer-events:none}
+small,#status{color:#506169;font-size:14px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+td,th{text-align:right;padding:9px 6px;border-bottom:1px solid #dee4e4;white-space:nowrap}
+th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:left}
+.wide{overflow:auto}footer{font-size:14px;color:#546169;margin-top:28px}
+[hidden]{display:none!important}
+</style>
+<link rel="stylesheet" href="celp-preview/home.css">
+<nav><strong>ASAS / Group 06</strong><a href="#listen">Listening lab</a><a href="#results">Results</a><a href="#method">Method</a><a href="./crosscodec-demo/">Advanced experiments ↗</a></nav>
+<header class="front">
+<h1><b>CELP</b> <span>Code-Excited Linear Prediction</span></h1>
+<div class="cover">
+<div class="covercopy">
+<a href="#compare">Listen to the difference ↓</a>
+</div>
+<a class="frame" href="celp-preview/frame.png" target="_blank" rel="noopener" aria-label="Open the full slide showing the bit allocation for 20 ms of speech"><img src="celp-preview/frame.png" alt="Original and decoded waveforms. Each frame uses 256 bits for LPC, 112 for pitch and 80 for four codeword indices and gains."></a>
+</div>
+<div id="compare"></div>
+<div class="duet">
+<div class="strip"><strong>Listen &amp; compare</strong><select id="take" aria-label="English recording"><option value="26">English · Clip 26</option><option value="24">English · Clip 24</option><option value="4">English · Clip 04</option></select></div>
+<div class="lane"><button id="orig">Original</button><canvas width="1800" height="180" aria-label="Original waveform"></canvas><small>128 kb/s</small></div>
+<div class="lane coded"><button id="coded">CELP</button><canvas width="1800" height="180" aria-label="CELP waveform"></canvas><small>22.4 kb/s</small></div>
+<div class="transport"><button id="again" aria-label="Restart audio">↺</button><input type="range" min="0" max="1" step="0.001" value="0" id="scrub" aria-label="Seek in both recordings"><output id="clock"></output></div>
+<audio hidden id="previewSound"></audio>
+<small id="hint" role="status">Switch tracks mid-sentence to compare consonants. Click either waveform to seek.</small>
+</div>
+<div class="figs">
+<article><h2>What fits in 20 ms?</h2><p>CELP sends 17.5% of the original bits.</p>
+<div class="bar"><span>PCM</span><i style="--w:100%"></i><b>2,560 bits</b></div>
+<div class="bar"><span>CELP</span><i style="--w:17.5%"></i><b>448 bits</b></div>
+<details><summary>Where do the 448 bits go?</summary>256 for LPC coefficients, 112 for pitch and 80 for codeword indices and gains.</details></article>
+<article><h2>Why use two predictors?</h2><p>Mean SNR across 44 English clips · higher is better</p>
+<div class="bar"><span>Neither</span><i style="--w:12.87%"></i><b>1.35 dB</b></div>
+<div class="bar"><span>LPC only</span><i style="--w:60.86%"></i><b>6.38 dB</b></div>
+<div class="bar"><span>Pitch only</span><i style="--w:59.28%"></i><b>6.22 dB</b></div>
+<div class="bar"><span>Both</span><i style="--w:100%"></i><b>10.48 dB</b></div>
+<small>Floating-point CELP · 1,024 Gaussian codewords</small></article>
+</div>
+<details class="stages"><summary>Inside CELP · See all six waveforms</summary>
+<p>Our reconstruction of Figure 4 uses a separate 100 ms excerpt. Compare the input and synthesized speech, then the LPC residuals (×5) and the excitation after pitch prediction (×10).</p>
+<img src="celp-preview/stages.png" alt="Six waveforms from the group’s CELP implementation, with input, synthesis, LPC residuals, pitch residual and coded innovation" loading="lazy" style="display:block;width:100%;max-width:820px;margin:auto">
+</details>
+</header>
+<main>
+<section id="listen">
+<h2>Listening lab</h2>
+<p>Compare CELP, Opus and MLow on starred clips. For matched packet loss across all three codecs, open <a href="./crosscodec-demo/">Advanced experiments</a>.</p>
+<div class="row">
+<select id="language" aria-label="Language"><option value="EN">English · 44</option><option value="ZH">Mandarin · 12</option></select>
+<select id="clip" aria-label="Recording"></select>
+<select id="mode" aria-label="Listening mode"><option>Compare codecs</option><option>Packet loss</option><option>Blind listening</option></select>
+</div>
+<div id="loss" class="row" style="margin-top:14px" hidden>
+<select id="version" aria-label="MLow-inspired version"><option>Improved</option><option>Baseline</option></select>
+<select id="rate" aria-label="Target packet loss"><option value="10">10% target loss</option><option value="30" selected>30% target loss</option></select>
+</div>
+<div id="choices" class="row"></div>
+<div id="plot"><canvas width="900" height="150" id="chart" aria-label="Audio signal"></canvas><div id="marker"></div></div>
+<audio id="player" controls preload="auto"></audio>
+<div class="row" style="margin:12px 0"><button id="view">Show spectrogram</button><button id="reveal" hidden>Reveal codecs</button><button id="shuffle" hidden>Shuffle</button></div>
+<div id="status" aria-live="polite"></div>
+<small id="tip"></small>
+</section>
+<section id="results"><h2 id="heading"></h2>
+<div class="wide"><table><thead id="columns"></thead><tbody id="body"></tbody></table></div>
+<p id="note"></p><a href="summary.csv" download>Summary CSV</a> · <a href="all.csv" download>Per-clip CSV</a></section>
+<section id="method"><h2>Method</h2>
+<p>English: 44 test clips from 11 speakers. Mandarin: 12 validation clips from 3 speakers. Scores are clip averages. SNR measures waveform fidelity; STOI estimates intelligibility. PESQ-NB uses only clean clips lasting 8–30 seconds.</p>
+<p>Both MLow-inspired versions use 15 bytes per 20 ms. The improved version adds perceptual weighting, closed-loop pitch selection and balanced training weights. Neither is Meta’s official codec. The 8 kHz references were resampled to 16 kHz for coding and back to 8 kHz for scoring.</p>
+<p>Loss tests use the same simulated packet positions for both versions. Silence resets decoder state. Replay repeats the previous frame with fading and decays the prediction history. No FEC or live network is involved.</p>
+<footer>LibriSpeech · Panayotov et al. · <a href="https://www.openslr.org/12/">CC BY 4.0</a> / AISHELL-1 · Bu et al. · <a href="https://www.openslr.org/33/">Apache 2.0</a>. Audio was decoded and scaled with a shared gain per clip. CELP samples: Group 06.</footer>
+</section></main>
+<script src="data.js"></script><script src="lab.js"></script>
+<script src="celp-preview/clips.js"></script><script src="celp-preview/home.js"></script></html>
