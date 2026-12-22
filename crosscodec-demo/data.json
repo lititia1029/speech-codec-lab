@@ -1,0 +1,2717 @@
+{
+  "schema": 1,
+  "clips": [
+    {
+      "id": "7127-75946-0004",
+      "language": "EN",
+      "duration": 4.49,
+      "conditions": [
+        {
+          "id": "random-0-0",
+          "experiment": "random",
+          "targetLoss": 0,
+          "burstMs": 0,
+          "mask": {
+            "bits": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "packets": 225,
+            "lost": 0,
+            "actualLoss": 0.0
+          },
+          "maskId": "7127-75946-0004_R0_S0",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/7127-75946-0004/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 7.19598401974928,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_R0_S0_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 9.06007959550726,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_R0_S0_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 1.03570702802005,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_R0_S0_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 4.7452737293726,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_R0_S0_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 4.75598020222418,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_R0_S0_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "random-10-0",
+          "experiment": "random",
+          "targetLoss": 10,
+          "burstMs": 0,
+          "mask": {
+            "bits": "010000001000000000000000010000000000000010000000000100000000000100000000000000010001000000000000000000100000100100000000001000001000000000010000000000001000000000000000100000010001000000000000000000000000000000010100000000000",
+            "packets": 225,
+            "lost": 20,
+            "actualLoss": 8.88888888888889
+          },
+          "maskId": "7127-75946-0004_R10_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/7127-75946-0004/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 5.73445321443189,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 5.1143182794873,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 6.17178956567444,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_R10_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 6.52995859409394,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 5.87281717674917,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 6.34474193967233,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_R10_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 0.870702340590263,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 0.668216608761063,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 0.85947998806731,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_R10_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 4.12944283417075,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 3.65377878432321,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 4.23385691642442,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_R10_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 4.09829475203138,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 3.64972256362684,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 4.2616111000633,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_R10_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "random-30-0",
+          "experiment": "random",
+          "targetLoss": 30,
+          "burstMs": 0,
+          "mask": {
+            "bits": "010001011001100001110110010101100100000010001100000111000000001100000000011000010011101000000000101010100000100100000000101000001100000111010010010010001110010000100110100010011101000000000010000000000000000100010100000000000",
+            "packets": 225,
+            "lost": 65,
+            "actualLoss": 28.88888888888889
+          },
+          "maskId": "7127-75946-0004_R30_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/7127-75946-0004/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 3.30706899139499,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 2.42918453740954,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 3.46622502132892,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_R30_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 2.44385415676832,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 1.61862905502188,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 1.80484734590016,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_R30_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 0.524596008414566,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 0.194505650611435,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 0.263590673536907,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_R30_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 2.68820794903748,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 1.94790164732693,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 2.77211771669356,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_R30_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 2.64950412622122,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 1.94820391251458,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 2.73682485189141,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_R30_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-20",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 20,
+          "mask": {
+            "bits": "001000100101000000000000000000000000010010000001000000000000000000010100001000000001000000000100000000000000000000100010000010000000100000000000100010000100010100000100101000000001000100000000000100000010000001000000000000100",
+            "packets": 225,
+            "lost": 30,
+            "actualLoss": 13.333333333333334
+          },
+          "maskId": "7127-75946-0004_B20_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/7127-75946-0004/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 5.04473943019293,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_B20_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 4.57282603962907,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_B20_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 0.879802925315554,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_B20_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 3.86863825561763,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_B20_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 3.84484148670137,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_B20_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-40",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 40,
+          "mask": {
+            "bits": "000000000000000000000110000000000000000000000000011001100000110000000000000000011000000001100000000000000000001100110000110000000011000000000000000000110000000000000000000000000000110000000000001100110000110000000000000000000",
+            "packets": 225,
+            "lost": 30,
+            "actualLoss": 13.333333333333334
+          },
+          "maskId": "7127-75946-0004_B40_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/7127-75946-0004/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 4.82786102521068,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_B40_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 4.48330571614964,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_B40_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 1.04402120729951,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_B40_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 3.80590510097453,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_B40_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 3.72841269912757,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_B40_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-60",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 60,
+          "mask": {
+            "bits": "000111000000000000111000000000000000000000000000000000000000000000000000000000000000011100111000000000000111000000000000000001110011100001110000000000000000011100000000000000000000000000000000000000000000000000000000000001110",
+            "packets": 225,
+            "lost": 30,
+            "actualLoss": 13.333333333333334
+          },
+          "maskId": "7127-75946-0004_B60_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/7127-75946-0004/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 3.86678480781619,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_B60_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 3.67888355403363,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_B60_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 0.54963356582199,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_B60_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 3.0178082443359,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_B60_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 2.86327042788727,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_B60_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-100",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 100,
+          "mask": {
+            "bits": "000000000000000000000000000000000000000001111100000000000111110000000000000000000000000000000000000000000000000000000000111110000000000000000000000000000000000000000111110000000000000111110000000000000000000000000000001111100",
+            "packets": 225,
+            "lost": 30,
+            "actualLoss": 13.333333333333334
+          },
+          "maskId": "7127-75946-0004_B100_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/7127-75946-0004/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 6.11026822515604,
+              "file": "audio/7127-75946-0004/celp_7127-75946-0004_B100_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2338530066815,
+              "snr": 8.12457060131343,
+              "file": "audio/7127-75946-0004/opus15_7127-75946-0004_B100_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 0.8809325017888,
+              "file": "audio/7127-75946-0004/opus6_7127-75946-0004_B100_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 4.44217387607497,
+              "file": "audio/7127-75946-0004/mlow-b_7127-75946-0004_B100_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.01336302895323,
+              "snr": 4.33414020759648,
+              "file": "audio/7127-75946-0004/mlow-i_7127-75946-0004_B100_S111_plc.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3575-170457-0034",
+      "language": "EN",
+      "duration": 3.495,
+      "conditions": [
+        {
+          "id": "random-0-0",
+          "experiment": "random",
+          "targetLoss": 0,
+          "burstMs": 0,
+          "mask": {
+            "bits": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "packets": 175,
+            "lost": 0,
+            "actualLoss": 0.0
+          },
+          "maskId": "3575-170457-0034_R0_S0",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/3575-170457-0034/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 11.5931861643101,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_R0_S0_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 5.00677082487357,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_R0_S0_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 2.53527760433006,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_R0_S0_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 7.88604232873773,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_R0_S0_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 7.78898410260058,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_R0_S0_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "random-10-0",
+          "experiment": "random",
+          "targetLoss": 10,
+          "burstMs": 0,
+          "mask": {
+            "bits": "0000000000000001100000000000000000000000000000000010000000000000001000010000000001000000000000010000011100010000000000000000001000001000000010010000000010000101000100000000000",
+            "packets": 175,
+            "lost": 19,
+            "actualLoss": 10.857142857142858
+          },
+          "maskId": "3575-170457-0034_R10_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/3575-170457-0034/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 5.99304054306453,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 5.1322837009146,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 6.59157632222242,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_R10_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 3.44162821679224,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 2.97433474678072,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 3.59254357089166,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_R10_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 1.44473697038303,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 1.29630071564723,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 1.49295160491288,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_R10_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 5.40352034972253,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 4.7564239941926,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 5.56765082533502,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_R10_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 5.25888560089685,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 4.65583103050223,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 5.26408478391664,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_R10_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "random-30-0",
+          "experiment": "random",
+          "targetLoss": 30,
+          "burstMs": 0,
+          "mask": {
+            "bits": "0000101011001111110000000100111101100000000000000010110010001000001100110110001011001010000010110100111100010100000000001000011010101100001010010100111010000111000100001001100",
+            "packets": 175,
+            "lost": 65,
+            "actualLoss": 37.142857142857146
+          },
+          "maskId": "3575-170457-0034_R30_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/3575-170457-0034/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 2.94440734998244,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 2.16322660876923,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 3.42197460726308,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_R30_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 1.61000243943164,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 1.1159378848003,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 1.73813517349817,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_R30_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 0.407800925701844,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 0.139376194122546,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 0.475670492402646,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_R30_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 3.06788675426101,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 2.29217056906563,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 3.32403627539068,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_R30_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 2.9819703601705,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 2.24425509142734,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 3.15202596564871,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_R30_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-20",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 20,
+          "mask": {
+            "bits": "0001000100010010001000010000001001010100001000000010010000000000000001000000000000000100001010000101010000000000000000000000010000000100001000010010010000000000100101000000100",
+            "packets": 175,
+            "lost": 30,
+            "actualLoss": 17.142857142857142
+          },
+          "maskId": "3575-170457-0034_B20_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/3575-170457-0034/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 4.20876977908703,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_B20_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 3.24391804152037,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_B20_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 1.23991705136679,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_B20_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 5.40397471714007,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_B20_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 4.91913192557749,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_B20_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-40",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 40,
+          "mask": {
+            "bits": "0110001100001100000011000011000110000000000110000011000000000000110000000000000000000000000000000000000000000000001100000000000000110110000000110000000000000000000000000110011",
+            "packets": 175,
+            "lost": 30,
+            "actualLoss": 17.142857142857142
+          },
+          "maskId": "3575-170457-0034_B40_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/3575-170457-0034/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 6.79793131939187,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_B40_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 4.19570252647655,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_B40_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 1.83528449218137,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_B40_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 6.58049710910836,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_B40_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 6.24272064761112,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_B40_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-60",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 60,
+          "mask": {
+            "bits": "0000000000000000001110111000000011100000000000000000001110001110001110000000000000111000000111000000000000000000000000000000000000000000000000000000000000000000111000111000000",
+            "packets": 175,
+            "lost": 30,
+            "actualLoss": 17.142857142857142
+          },
+          "maskId": "3575-170457-0034_B60_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/3575-170457-0034/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 6.55419429814139,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_B60_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 3.25253385385867,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_B60_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 1.29952273215384,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_B60_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 5.54724727720327,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_B60_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 5.42484212243,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_B60_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-100",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 100,
+          "mask": {
+            "bits": "1111100000000000000111110000000000111110000000000000000000000000000000000000000000011111000000000000000000000000000000000000000011111000000000000000000000000000001111100000000",
+            "packets": 175,
+            "lost": 30,
+            "actualLoss": 17.142857142857142
+          },
+          "maskId": "3575-170457-0034_B100_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/3575-170457-0034/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.221745350500699,
+              "snr": 4.60420159297722,
+              "file": "audio/3575-170457-0034/celp_3575-170457-0034_B100_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.3087267525036,
+              "snr": 2.46273634662966,
+              "file": "audio/3575-170457-0034/opus15_3575-170457-0034_B100_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.042918454935619,
+              "snr": 1.63530137298045,
+              "file": "audio/3575-170457-0034/opus6_3575-170457-0034_B100_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 5.15471381633324,
+              "file": "audio/3575-170457-0034/mlow-b_3575-170457-0034_B100_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00858369098712,
+              "snr": 5.19527993677574,
+              "file": "audio/3575-170457-0034/mlow-i_3575-170457-0034_B100_S111_plc.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BAC009S0725W0300",
+      "language": "ZH",
+      "duration": 3.934125,
+      "conditions": [
+        {
+          "id": "random-0-0",
+          "experiment": "random",
+          "targetLoss": 0,
+          "burstMs": 0,
+          "mask": {
+            "bits": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "packets": 197,
+            "lost": 0,
+            "actualLoss": 0.0
+          },
+          "maskId": "BAC009S0725W0300_R0_S0",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0725W0300/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 10.0066513496274,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_R0_S0_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 10.0889828933804,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_R0_S0_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 2.19640329918664,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_R0_S0_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 8.62566082037478,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_R0_S0_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 9.41418686359473,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_R0_S0_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "random-10-0",
+          "experiment": "random",
+          "targetLoss": 10,
+          "burstMs": 0,
+          "mask": {
+            "bits": "00000001000101000000100100000000000000001010011001010000000000000000000000000000010000000010000000000100000000000000000000100001000000000000000100000000000000000001000000000100000100010000000000000",
+            "packets": 197,
+            "lost": 21,
+            "actualLoss": 10.65989847715736
+          },
+          "maskId": "BAC009S0725W0300_R10_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0725W0300/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 6.9670102652963,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 5.79266281322587,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 7.01567614242863,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_R10_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 6.71038479842884,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 5.50475613377735,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 7.16622049202364,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_R10_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 1.73440489641766,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 1.28456506465628,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 1.61193846478378,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_R10_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 6.911558084857,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 5.78745256255567,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 6.90544344411343,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_R10_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 7.2344191519245,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 5.89150193359229,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 7.44000860483052,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_R10_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "random-30-0",
+          "experiment": "random",
+          "targetLoss": 30,
+          "burstMs": 0,
+          "mask": {
+            "bits": "01000001010101000000100110000000000000011010111001010010100000100000100011100000010010101010000010000101000000010000000001101001010000000001010100010000000101010001011000000100000100010000111010001",
+            "packets": 197,
+            "lost": 55,
+            "actualLoss": 27.918781725888326
+          },
+          "maskId": "BAC009S0725W0300_R30_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0725W0300/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 4.26555546128413,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 2.26674324988093,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 4.63004130329807,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_R30_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 3.98794705567578,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 2.34560922104858,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 4.42924783411852,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_R30_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 1.22320470798393,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 0.532880419205248,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 1.28011734494142,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_R30_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 4.47386728084214,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 2.62661048083799,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 4.85125963126713,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_R30_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 4.61042199623225,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 2.63613532938363,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 5.25671146952631,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_R30_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-20",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 20,
+          "mask": {
+            "bits": "10010101000000000000000000000100000100000000100100100000000001000000001010000000001000000010000000100000000010010100000101001000000000001000010000000000000010000100000000000000010100100000000010100",
+            "packets": 197,
+            "lost": 30,
+            "actualLoss": 15.228426395939087
+          },
+          "maskId": "BAC009S0725W0300_B20_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0725W0300/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 5.14317447806333,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_B20_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 3.69386885779166,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_B20_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 1.75132414045922,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_B20_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 5.28584276470712,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_B20_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 5.52535284755467,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_B20_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-40",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 40,
+          "mask": {
+            "bits": "00110000000000011000011000011000000000000000000000000001100110000000011000011000000000000000000000000000000000000000000000001100000000000011000000000000110000011001101100000110000000000000000000000",
+            "packets": 197,
+            "lost": 30,
+            "actualLoss": 15.228426395939087
+          },
+          "maskId": "BAC009S0725W0300_B40_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0725W0300/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 7.93961137234608,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_B40_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 7.8077666279518,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_B40_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 1.83503446941253,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_B40_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 7.25362003132901,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_B40_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 7.66641795774359,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_B40_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-60",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 60,
+          "mask": {
+            "bits": "00000000000111011100000000001110000000000000000000000000000000000011100000000001110000000000011100000000000000000000000000000000000000000000000000011100111001110000000000000000000000000011100000000",
+            "packets": 197,
+            "lost": 30,
+            "actualLoss": 15.228426395939087
+          },
+          "maskId": "BAC009S0725W0300_B60_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0725W0300/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 5.7784931385886,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_B60_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 4.50952515910022,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_B60_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 2.02987426348915,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_B60_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 6.16051655312874,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_B60_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 6.35880238334867,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_B60_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-100",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 100,
+          "mask": {
+            "bits": "00011111000000000001111100000000000011111000000000000000000000000000000000000000111110000000000000000000000000111110000000000000000000000000000000000111110000000000000000000000000000000000000000000",
+            "packets": 197,
+            "lost": 30,
+            "actualLoss": 15.228426395939087
+          },
+          "maskId": "BAC009S0725W0300_B100_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0725W0300/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2226988212118,
+              "snr": 5.45089281206386,
+              "file": "audio/BAC009S0725W0300/celp_BAC009S0725W0300_B100_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.2999714040606,
+              "snr": 4.67583659085563,
+              "file": "audio/BAC009S0725W0300/opus15_BAC009S0725W0300_B100_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.03946239633972,
+              "snr": 1.16547562156224,
+              "file": "audio/BAC009S0725W0300/opus6_BAC009S0725W0300_B100_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 5.12758878012132,
+              "file": "audio/BAC009S0725W0300/mlow-b_BAC009S0725W0300_B100_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.00896006100467,
+              "snr": 5.34395142608379,
+              "file": "audio/BAC009S0725W0300/mlow-i_BAC009S0725W0300_B100_S111_plc.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BAC009S0724W0346",
+      "language": "ZH",
+      "duration": 3.906,
+      "conditions": [
+        {
+          "id": "random-0-0",
+          "experiment": "random",
+          "targetLoss": 0,
+          "burstMs": 0,
+          "mask": {
+            "bits": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "packets": 196,
+            "lost": 0,
+            "actualLoss": 0.0
+          },
+          "maskId": "BAC009S0724W0346_R0_S0",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0724W0346/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 7.96646667445644,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_R0_S0_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 5.56178872789966,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_R0_S0_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 2.93370834256824,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_R0_S0_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 6.42544839897943,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_R0_S0_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 6.92207190110662,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_R0_S0_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "random-10-0",
+          "experiment": "random",
+          "targetLoss": 10,
+          "burstMs": 0,
+          "mask": {
+            "bits": "0000100000000001000100000100000000000000100000000100000000000000000000000000000000000100001010010000000000000000000100000100000000000000000000000110000000000000000000000000001000000000000000000000",
+            "packets": 196,
+            "lost": 15,
+            "actualLoss": 7.653061224489796
+          },
+          "maskId": "BAC009S0724W0346_R10_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0724W0346/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 7.00133398042017,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 6.34011857547337,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 7.07877397625171,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_R10_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 5.03402049914683,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 4.65482712507125,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 5.01234174872816,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_R10_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 2.71764987420116,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 2.53491793519216,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 2.72509464862601,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_R10_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.83965210305033,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.2946181237653,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.8540868050104,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_R10_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 6.27582824065053,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_R10_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.71410240469648,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_R10_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 6.32637554697772,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_R10_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "random-30-0",
+          "experiment": "random",
+          "targetLoss": 30,
+          "burstMs": 0,
+          "mask": {
+            "bits": "0010100000001001100111010100001100000110100100001100000010010010011100001000101101000100001010011010000000000001001110100100010000001110010010001111000101010010000010010000001000000100000000000000",
+            "packets": 196,
+            "lost": 59,
+            "actualLoss": 30.102040816326532
+          },
+          "maskId": "BAC009S0724W0346_R30_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0724W0346/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 3.92598780789681,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 1.79314180239877,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 3.81163572893671,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_R30_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 3.03658761573531,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 1.19394444784215,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 3.17125797656342,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_R30_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 1.93441656435018,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 0.606971348686238,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 1.95249394233954,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_R30_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 3.76235499802882,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 1.57730269870697,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 3.90308889932695,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_R30_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "mute_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 3.90076380669188,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_R30_S111_mute_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "repeat_output",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 2.05370031975154,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_R30_S111_repeat_output.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 4.02766289146767,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_R30_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-20",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 20,
+          "mask": {
+            "bits": "0000001000000010010000000000001000000010100100000100000000000000000001000000100001000000010000101000001010000100100001000000000010000001010100100010001000000000010000000010001000010000000000000000",
+            "packets": 196,
+            "lost": 30,
+            "actualLoss": 15.306122448979592
+          },
+          "maskId": "BAC009S0724W0346_B20_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0724W0346/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 5.29463470213765,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_B20_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 3.91411714536886,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_B20_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 2.23980547927374,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_B20_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 4.9904412549164,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_B20_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.31127957735043,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_B20_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-40",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 40,
+          "mask": {
+            "bits": "0000000000110000011000001100000001100110000000000110000001100000000000001100000000001100000000000000001100000000001100000110000000000001100000000000000000001100000000000000000000000000000000110000",
+            "packets": 196,
+            "lost": 30,
+            "actualLoss": 15.306122448979592
+          },
+          "maskId": "BAC009S0724W0346_B40_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0724W0346/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 5.81659481988904,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_B40_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 4.45327629821695,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_B40_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 2.4706807309194,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_B40_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 4.97564314847705,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_B40_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.27582484552463,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_B40_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-60",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 60,
+          "mask": {
+            "bits": "0011100000000000011100000000000000011100000000011100000000011100000000000000000111000001110000000000000000001110011100000000000000000000000111000000000000000000000000000000000000000000000000000000",
+            "packets": 196,
+            "lost": 30,
+            "actualLoss": 15.306122448979592
+          },
+          "maskId": "BAC009S0724W0346_B60_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0724W0346/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 6.12780215391843,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_B60_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 4.56306282430402,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_B60_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 2.41441593737321,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_B60_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.38129535464833,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_B60_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.73785003773994,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_B60_S111_plc.wav"
+            }
+          ]
+        },
+        {
+          "id": "burst-20-100",
+          "experiment": "burst",
+          "targetLoss": 20,
+          "burstMs": 100,
+          "mask": {
+            "bits": "0000000000000000000000000000000000000000000000000000000000000000000111110000000000000011111001111100000000000000000001111100000000000000001111100000000111110000000000000000000000000000000000000000",
+            "packets": 196,
+            "lost": 30,
+            "actualLoss": 15.306122448979592
+          },
+          "maskId": "BAC009S0724W0346_B100_S111",
+          "tracks": [
+            {
+              "key": "original",
+              "codec": "Original",
+              "method": "original",
+              "rate": null,
+              "payload": null,
+              "snr": null,
+              "file": "audio/BAC009S0724W0346/original.wav"
+            },
+            {
+              "key": "celp",
+              "codec": "CELP-MATLAB",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 5.93877245863317,
+              "file": "audio/BAC009S0724W0346/celp_BAC009S0724W0346_B100_S111_plc.wav"
+            },
+            {
+              "key": "opus15",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 15200,
+              "payload": 15.254480286738401,
+              "snr": 4.50673155470534,
+              "file": "audio/BAC009S0724W0346/opus15_BAC009S0724W0346_B100_S111_plc.wav"
+            },
+            {
+              "key": "opus6",
+              "codec": "Opus",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 2.39326385013635,
+              "file": "audio/BAC009S0724W0346/opus6_BAC009S0724W0346_B100_S111_plc.wav"
+            },
+            {
+              "key": "mlow-b",
+              "codec": "MLow-inspired-baseline",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.18812812555305,
+              "file": "audio/BAC009S0724W0346/mlow-b_BAC009S0724W0346_B100_S111_plc.wav"
+            },
+            {
+              "key": "mlow-i",
+              "codec": "MLow-inspired-improved",
+              "method": "plc",
+              "rate": 6000,
+              "payload": 6.02150537634409,
+              "snr": 5.50398255626574,
+              "file": "audio/BAC009S0724W0346/mlow-i_BAC009S0724W0346_B100_S111_plc.wav"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seed": 111,
+  "revision": "original",
+  "selectionPolicy": "CELP rail/log screen followed by duration/spoken-language selection; demonstration subset, not population estimate",
+  "configs": [
+    {
+      "key": "celp",
+      "codec": "CELP-MATLAB",
+      "rate": 15200
+    },
+    {
+      "key": "opus15",
+      "codec": "Opus",
+      "rate": 15200
+    },
+    {
+      "key": "opus6",
+      "codec": "Opus",
+      "rate": 6000
+    },
+    {
+      "key": "mlow-b",
+      "codec": "MLow-inspired-baseline",
+      "rate": 6000
+    },
+    {
+      "key": "mlow-i",
+      "codec": "MLow-inspired-improved",
+      "rate": 6000
+    }
+  ],
+  "sourceFs": 8000,
+  "packetMs": 20
+}
