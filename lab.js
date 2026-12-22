@@ -45,7 +45,7 @@ function configure(){
     get('reveal').disabled=false
     get('loss').hidden=!loss
     tracks=Object.keys(sample.tracks).filter(name=>!name.includes('-'))
-    labels=tracks.map(name=>['Baseline','Improved'].includes(name)?'MLow · '+name:name)
+    labels=tracks.map(name=>name==='Original'?'PCM16':['Baseline','Improved'].includes(name)?'MLow · '+name:name)
     if(loss){
         tracks=[version(),version()+'-'+rate()+'-0',version()+'-'+rate()+'-1']
         labels=['No loss','Silence','Fading replay']
@@ -130,13 +130,16 @@ function draw(){
     }
     get('status').textContent=status
 }
+function metric(value, digits=2){
+    return value!=null && value!=='' && Number.isFinite(Number(value)) ? Number(value).toFixed(digits) : '—'
+}
 function results(){
     const loss=mode()===1,english=lang()==='EN'
     const rows=scores.filter(row=>row.group===lang()&&(loss?row.codec===version().toLowerCase():row.target_pct==='0'))
     get('heading').textContent=(english?'English test':'Mandarin validation')+(loss?' · '+version():' · No loss')
     const line=(cells,tag='td')=>'<tr>'+cells.map(value=>'<'+tag+'>'+value+'</'+tag+'>').join('')+'</tr>'
     get('columns').innerHTML=line(loss?['Handling','Target','Actual','SNR (dB)','STOI']:['Codec','kb/s','SNR (dB)','STOI','PESQ-NB'],'th')
-    get('body').innerHTML=rows.map(row=>line(loss?[row.target_pct==='0'?'No loss':row.plc==='1'?'Replay':'Silence',row.target_pct+'%',Number(row.actual_pct).toFixed(1)+'%',row.snr,row.stoi]:[{'CELP-high':'CELP high','Opus-local':'Opus (local)','Opus-team':'Opus (team)',baseline:'MLow baseline',improved:'MLow improved'}[row.codec],Number(row.kbps).toFixed(2),row.snr,row.stoi,row.pesq_clean])).join('')
+    get('body').innerHTML=rows.map(row=>line(loss?[row.target_pct==='0'?'No loss':row.plc==='1'?'Replay':'Silence',metric(row.target_pct,1)+'%',metric(row.actual_pct,1)+'%',metric(row.snr),metric(row.stoi)]:[{'CELP-high':'CELP high','Opus-local':'Opus (local)','Opus-team':'Opus (team)',baseline:'MLow baseline',improved:'MLow improved'}[row.codec],metric(row.kbps,1),metric(row.snr),metric(row.stoi),metric(row.pesq_clean)])).join('')
     get('note').textContent=loss?'MLow-inspired only. A higher STOI can accompany a lower SNR.':english?'PESQ: 18 clips. CELP uses a higher bitrate. English Opus was rerun locally with libopus 1.6.1.':'PESQ: only 2 clips. CELP used a different Mandarin list and is excluded.'
 }
 get('reveal').onclick=()=>{

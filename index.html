@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Speech Codec Lab · ASAS</title>
+<title>CELP Listening Lab · ASAS</title>
 <style>
 *{box-sizing:border-box}
 body{max-width:920px;margin:0 auto;padding:28px 5% 60px;font:16px/1.55 system-ui,sans-serif;color:#202b30;background:#fff}
@@ -29,11 +29,49 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 .wide{overflow:auto}footer{font-size:14px;color:#546169;margin-top:28px}
 [hidden]{display:none!important}
 </style>
-<nav><strong>ASAS / Group 06</strong><a href="#listen">Listen</a><a href="#results">Results</a><a href="#method">Method</a><a href="./crosscodec-demo/">Advanced Experiments</a></nav>
-<h1>Speech Codec Lab</h1>
-<p>Compare the same sentence across codecs, then listen to what happens when packets go missing.</p>
+<link rel="stylesheet" href="celp-preview/home.css">
+<nav><strong>ASAS / Group 06</strong><a href="#listen">Listening lab</a><a href="#results">Results</a><a href="#method">Method</a><a href="./crosscodec-demo/">Advanced experiments ↗</a></nav>
+<header class="front">
+<h1><b>CELP</b> <span>Code-Excited Linear Prediction</span></h1>
+<div class="cover">
+<div class="covercopy">
+<a href="#compare">Listen to the difference ↓</a>
+</div>
+<a class="frame" href="celp-preview/frame.png" target="_blank" rel="noopener" aria-label="Open the full slide showing the bit allocation for 20 ms of speech"><img src="celp-preview/frame.png" alt="Original and decoded waveforms. Each frame uses 256 bits for LPC, 112 for pitch and 80 for four codeword indices and gains."></a>
+</div>
+<div id="compare"></div>
+<div class="duet">
+<div class="strip"><strong>Listen &amp; compare</strong><select id="take" aria-label="English recording"><option value="26">English · Clip 26</option><option value="24">English · Clip 24</option><option value="4">English · Clip 04</option></select></div>
+<div class="lane"><button id="orig">PCM16</button><canvas width="1800" height="180" aria-label="PCM16 waveform"></canvas><small>128.0 kb/s</small></div>
+<div class="lane coded"><button id="coded">CELP</button><canvas width="1800" height="180" aria-label="CELP waveform"></canvas><small>22.4 kb/s</small></div>
+<div class="transport"><button id="again" aria-label="Restart audio">↺</button><input type="range" min="0" max="1" step="0.001" value="0" id="scrub" aria-label="Seek in both recordings"><output id="clock"></output></div>
+<audio hidden id="previewSound"></audio>
+<small id="hint" role="status">Switch tracks mid-sentence to compare consonants. Click either waveform to seek.</small>
+</div>
+<div class="figs">
+<article><h2>What fits in 20 ms?</h2><p>8 kHz mono · CELP sends 17.5% of the PCM16 bits.</p>
+<div class="bar"><span>PCM16</span><i style="--w:100%"></i><b>2,560 bits</b></div>
+<div class="bar"><span>CELP</span><i style="--w:17.5%"></i><b>448 bits</b></div>
+<p><strong>PCM16</strong> · 8,000 samples/s × 16 bits/sample × 1 channel = <strong>128.0 kb/s</strong></p>
+<p><strong>CELP</strong> · 448 bits/frame × 50 frames/s = <strong>22.4 kb/s</strong></p>
+<p>Compression ratio · 2,560 ÷ 448 ≈ <strong>5.71:1</strong></p>
+<details><summary>Where do the 448 bits go?</summary>256 for LPC coefficients, 112 for pitch and 80 for codeword indices and gains.</details></article>
+<article><h2>Why use two predictors?</h2><p>Mean SNR across 44 English clips · higher is better</p>
+<div class="bar"><span>Neither</span><i style="--w:12.87%"></i><b>1.35 dB</b></div>
+<div class="bar"><span>LPC only</span><i style="--w:60.86%"></i><b>6.38 dB</b></div>
+<div class="bar"><span>Pitch only</span><i style="--w:59.28%"></i><b>6.22 dB</b></div>
+<div class="bar"><span>Both</span><i style="--w:100%"></i><b>10.48 dB</b></div>
+<small>Floating-point CELP · 1,024 Gaussian codewords</small></article>
+</div>
+<details class="stages"><summary>Inside CELP · See all six waveforms</summary>
+<p>Our reconstruction of Figure 4 uses a separate 100 ms excerpt. Compare the input and synthesized speech, then the LPC residuals (×5) and the excitation after pitch prediction (×10).</p>
+<img src="celp-preview/stages.png" alt="Six waveforms from the group’s CELP implementation, with input, synthesis, LPC residuals, pitch residual and coded innovation" loading="lazy" style="display:block;width:100%;max-width:820px;margin:auto">
+</details>
+</header>
 <main>
 <section id="listen">
+<h2>Listening lab</h2>
+<p>Compare CELP, Opus and MLow on starred clips. For matched packet loss across all three codecs, open <a href="./crosscodec-demo/">Advanced experiments</a>.</p>
 <div class="row">
 <select id="language" aria-label="Language"><option value="EN">English · 44</option><option value="ZH">Mandarin · 12</option></select>
 <select id="clip" aria-label="Recording"></select>
@@ -41,7 +79,7 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 </div>
 <div id="loss" class="row" style="margin-top:14px" hidden>
 <select id="version" aria-label="MLow-inspired version"><option>Improved</option><option>Baseline</option></select>
-<select id="rate" aria-label="Target packet loss"><option value="10">10% target loss</option><option value="30" selected>30% target loss</option></select>
+<select id="rate" aria-label="Target packet loss"><option value="10">10.0% target loss</option><option value="30" selected>30.0% target loss</option></select>
 </div>
 <div id="choices" class="row"></div>
 <div id="plot"><canvas width="900" height="150" id="chart" aria-label="Audio signal"></canvas><div id="marker"></div></div>
@@ -59,4 +97,5 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 <p>Loss tests use the same simulated packet positions for both versions. Silence resets decoder state. Replay repeats the previous frame with fading and decays the prediction history. No FEC or live network is involved.</p>
 <footer>LibriSpeech · Panayotov et al. · <a href="https://www.openslr.org/12/">CC BY 4.0</a> / AISHELL-1 · Bu et al. · <a href="https://www.openslr.org/33/">Apache 2.0</a>. Audio was decoded and scaled with a shared gain per clip. CELP samples: Group 06.</footer>
 </section></main>
-<script src="data.js"></script><script src="lab.js"></script></html>
+<script src="data.js"></script><script src="lab.js?v=2394edc"></script>
+<script src="celp-preview/clips.js"></script><script src="celp-preview/home.js"></script></html>
