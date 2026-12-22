@@ -49,9 +49,12 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 <small id="hint" role="status">Switch tracks mid-sentence to compare consonants. Click either waveform to seek.</small>
 </div>
 <div class="figs">
-<article><h2>What fits in 20 ms?</h2><p>CELP sends 17.5% of the original bits.</p>
+<article><h2>What fits in 20 ms?</h2><p>8 kHz mono · CELP sends 17.5% of the PCM16 bits.</p>
 <div class="bar"><span>PCM16</span><i style="--w:100%"></i><b>2,560 bits</b></div>
 <div class="bar"><span>CELP</span><i style="--w:17.5%"></i><b>448 bits</b></div>
+<p><strong>PCM16</strong> · 8,000 samples/s × 16 bits/sample × 1 channel = <strong>128.0 kb/s</strong></p>
+<p><strong>CELP</strong> · 448 bits/frame × 50 frames/s = <strong>22.4 kb/s</strong></p>
+<p>Compression ratio · 2,560 ÷ 448 ≈ <strong>5.71:1</strong></p>
 <details><summary>Where do the 448 bits go?</summary>256 for LPC coefficients, 112 for pitch and 80 for codeword indices and gains.</details></article>
 <article><h2>Why use two predictors?</h2><p>Mean SNR across 44 English clips · higher is better</p>
 <div class="bar"><span>Neither</span><i style="--w:12.87%"></i><b>1.35 dB</b></div>
