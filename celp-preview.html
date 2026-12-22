@@ -42,7 +42,7 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 <div id="compare"></div>
 <div class="duet">
 <div class="strip"><strong>Listen &amp; compare</strong><select id="take" aria-label="English recording"><option value="26">English · Clip 26</option><option value="24">English · Clip 24</option><option value="4">English · Clip 04</option></select></div>
-<div class="lane"><button id="orig">Original</button><canvas width="1800" height="180" aria-label="Original waveform"></canvas><small>128 kb/s</small></div>
+<div class="lane"><button id="orig">PCM16</button><canvas width="1800" height="180" aria-label="PCM16 waveform"></canvas><small>128 kb/s</small></div>
 <div class="lane coded"><button id="coded">CELP</button><canvas width="1800" height="180" aria-label="CELP waveform"></canvas><small>22.4 kb/s</small></div>
 <div class="transport"><button id="again" aria-label="Restart audio">↺</button><input type="range" min="0" max="1" step="0.001" value="0" id="scrub" aria-label="Seek in both recordings"><output id="clock"></output></div>
 <audio hidden id="previewSound"></audio>
@@ -50,7 +50,7 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 </div>
 <div class="figs">
 <article><h2>What fits in 20 ms?</h2><p>CELP sends 17.5% of the original bits.</p>
-<div class="bar"><span>PCM</span><i style="--w:100%"></i><b>2,560 bits</b></div>
+<div class="bar"><span>PCM16</span><i style="--w:100%"></i><b>2,560 bits</b></div>
 <div class="bar"><span>CELP</span><i style="--w:17.5%"></i><b>448 bits</b></div>
 <details><summary>Where do the 448 bits go?</summary>256 for LPC coefficients, 112 for pitch and 80 for codeword indices and gains.</details></article>
 <article><h2>Why use two predictors?</h2><p>Mean SNR across 44 English clips · higher is better</p>
@@ -94,5 +94,13 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 <p>Loss tests use the same simulated packet positions for both versions. Silence resets decoder state. Replay repeats the previous frame with fading and decays the prediction history. No FEC or live network is involved.</p>
 <footer>LibriSpeech · Panayotov et al. · <a href="https://www.openslr.org/12/">CC BY 4.0</a> / AISHELL-1 · Bu et al. · <a href="https://www.openslr.org/33/">Apache 2.0</a>. Audio was decoded and scaled with a shared gain per clip. CELP samples: Group 06.</footer>
 </section></main>
+<script>
+const comparisonButtons = document.getElementById('choices')
+new MutationObserver(() => {
+  for (const button of comparisonButtons.children) {
+    if (button.textContent === 'Original') button.textContent = 'PCM16'
+  }
+}).observe(comparisonButtons, {childList:true})
+</script>
 <script src="data.js"></script><script src="lab.js"></script>
 <script src="celp-preview/clips.js"></script><script src="celp-preview/home.js"></script></html>
