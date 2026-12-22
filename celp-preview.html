@@ -30,7 +30,7 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 [hidden]{display:none!important}
 </style>
 <link rel="stylesheet" href="celp-preview/home.css">
-<nav><strong>ASAS / Group 06</strong><a href="#listen">Listening lab</a><a href="#results">Results</a><a href="#method">Method</a><a href="./crosscodec-demo/">Advanced experiments ↗</a></nav>
+<nav><strong>ASAS / Group 06</strong><a href="#listen">Listening lab</a><a href="#results">Results</a><a href="#method">Method</a><a href="./crosscodec-demo/preview.html">Advanced experiments ↗</a></nav>
 <header class="front">
 <h1><b>CELP</b> <span>Code-Excited Linear Prediction</span></h1>
 <div class="cover">
@@ -42,7 +42,7 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 <div id="compare"></div>
 <div class="duet">
 <div class="strip"><strong>Listen &amp; compare</strong><select id="take" aria-label="English recording"><option value="26">English · Clip 26</option><option value="24">English · Clip 24</option><option value="4">English · Clip 04</option></select></div>
-<div class="lane"><button id="orig">PCM16</button><canvas width="1800" height="180" aria-label="PCM16 waveform"></canvas><small>128 kb/s</small></div>
+<div class="lane"><button id="orig">PCM16</button><canvas width="1800" height="180" aria-label="PCM16 waveform"></canvas><small>128.0 kb/s</small></div>
 <div class="lane coded"><button id="coded">CELP</button><canvas width="1800" height="180" aria-label="CELP waveform"></canvas><small>22.4 kb/s</small></div>
 <div class="transport"><button id="again" aria-label="Restart audio">↺</button><input type="range" min="0" max="1" step="0.001" value="0" id="scrub" aria-label="Seek in both recordings"><output id="clock"></output></div>
 <audio hidden id="previewSound"></audio>
@@ -68,7 +68,7 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 <main>
 <section id="listen">
 <h2>Listening lab</h2>
-<p>Compare CELP, Opus and MLow on starred clips. For matched packet loss across all three codecs, open <a href="./crosscodec-demo/">Advanced experiments</a>.</p>
+<p>Compare CELP, Opus and MLow on starred clips. For matched packet loss across all three codecs, open <a href="./crosscodec-demo/preview.html">Advanced experiments</a>.</p>
 <div class="row">
 <select id="language" aria-label="Language"><option value="EN">English · 44</option><option value="ZH">Mandarin · 12</option></select>
 <select id="clip" aria-label="Recording"></select>
@@ -76,7 +76,7 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 </div>
 <div id="loss" class="row" style="margin-top:14px" hidden>
 <select id="version" aria-label="MLow-inspired version"><option>Improved</option><option>Baseline</option></select>
-<select id="rate" aria-label="Target packet loss"><option value="10">10% target loss</option><option value="30" selected>30% target loss</option></select>
+<select id="rate" aria-label="Target packet loss"><option value="10">10.0% target loss</option><option value="30" selected>30.0% target loss</option></select>
 </div>
 <div id="choices" class="row"></div>
 <div id="plot"><canvas width="900" height="150" id="chart" aria-label="Audio signal"></canvas><div id="marker"></div></div>
@@ -94,13 +94,5 @@ th{background:#f4f6f6;font-weight:600}td:first-child,th:first-child{text-align:l
 <p>Loss tests use the same simulated packet positions for both versions. Silence resets decoder state. Replay repeats the previous frame with fading and decays the prediction history. No FEC or live network is involved.</p>
 <footer>LibriSpeech · Panayotov et al. · <a href="https://www.openslr.org/12/">CC BY 4.0</a> / AISHELL-1 · Bu et al. · <a href="https://www.openslr.org/33/">Apache 2.0</a>. Audio was decoded and scaled with a shared gain per clip. CELP samples: Group 06.</footer>
 </section></main>
-<script>
-const comparisonButtons = document.getElementById('choices')
-new MutationObserver(() => {
-  for (const button of comparisonButtons.children) {
-    if (button.textContent === 'Original') button.textContent = 'PCM16'
-  }
-}).observe(comparisonButtons, {childList:true})
-</script>
-<script src="data.js"></script><script src="lab.js"></script>
+<script src="data.js"></script><script src="celp-preview/lab.js"></script>
 <script src="celp-preview/clips.js"></script><script src="celp-preview/home.js"></script></html>
